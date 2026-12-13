@@ -94,6 +94,6 @@ A Spring Boot REST API featuring a layered architecture, relational data persist
 
 ## Currently
 
-- Pursuing a Software Engineering degree(64%).
+- Pursuing a Software Engineering degree (64%).
 - Building personal and academic projects to strengthen my development skills.
 - Interested in backend and full-stack development opportunities.
