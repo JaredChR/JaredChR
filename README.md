@@ -78,7 +78,7 @@ A full-stack platform that brings together real-time communication, account mana
 
 `Java` `Spring Boot` `Next.js` `C++` `PostgreSQL` `WebSockets` `Docker`
 
-### [Personal Portfolio](https://jaredch.netlify.app/en)
+### [Personal Portfolio](https://jaredchacon.com/en)
 
 A bilingual website showcasing my projects, technical skills, and experience in software engineering.
 
